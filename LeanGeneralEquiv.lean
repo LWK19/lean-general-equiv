@@ -1,0 +1,4 @@
+import LeanGeneralEquiv.TreeInput
+#print axioms EquivalenceCounting.TreeAlgorithm.main_correct
+#print axioms EquivalenceCounting.TreeOccurrence.inputMain_correct
+#print axioms EquivalenceCounting.TreeOccurrence.inputMain_success
